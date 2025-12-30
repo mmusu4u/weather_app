@@ -1,0 +1,43 @@
+# Miscellaneous
+*.class
+*.lock
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Visual Studio Code related
+.classpath
+.project
+.settings/
+.vscode/*
+
+# Generated files
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pubignore
+.pubspec.lock  # except when you need to pin specific package versions
+
+# Build artifacts
+/build/
+.dart_tool/
+/ios/Flutter/App.framework/
+/ios/Flutter/App.podspec.json
+/ios/Flutter/flutter_assets/
+
+# Dependency caching
+.pub-cache/
+
+# Secrets (add specific file names here if you have any, e.g., .env)
+# .env

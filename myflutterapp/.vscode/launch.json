@@ -1,0 +1,39 @@
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter • VEC",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "args": [
+        "--dart-define=ENV=vec",
+        "--dart-define=WEATHER_BASE_URL=https://api.openweathermap.org/data/2.5/forecast",
+        "--dart-define=WEATHER_API_KEY=227f267c78933e475b37851b07eaa906"
+      ]
+    },
+    {
+      "name": "Flutter • PTEST",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "args": [
+        "--dart-define=ENV=ptest",
+        "--dart-define=WEATHER_BASE_URL=https://api.openweathermap.org/data/2.5/forecast",
+        "--dart-define=WEATHER_API_KEY=227f267c78933e475b37851b07eaa906"
+      ]
+    },
+    {
+      "name": "Flutter • PROD",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "args": [
+        "--dart-define=ENV=pro",
+        "--dart-define=WEATHER_BASE_URL=https://api.openweathermap.org/data/2.5/forecast",
+        "--dart-define=WEATHER_API_KEY=227f267c78933e475b37851b07eaa906"
+      ]
+    }
+  ]
+}

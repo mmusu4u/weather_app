@@ -1,0 +1,9 @@
+name: http_client
+description: Local HTTP client module for Flutter project
+version: 0.1.0
+environment:
+  sdk: ">=2.19.0 <3.0.0"
+
+dependencies:
+  http: ^1.1.0
+  logging: ^1.1.0
